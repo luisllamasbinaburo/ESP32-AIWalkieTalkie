@@ -98,7 +98,7 @@ To try everything **without an API key**, start the demo mode (`demo.cmd` or `./
    and install **esp32 by Espressif Systems** from *Tools → Board → Boards Manager* (compiled with **4.0.0**).
 2. In *Tools → Manage Libraries*, install **M5Unified** (0.3.1 or later, it installs **M5GFX** too) and **ArduinoJson** (6.19 or later; 7.x also works).
 3. Copy `AIWalkieTalkie/secrets.example.h` as `AIWalkieTalkie/secrets.h` and set your WiFi, `PC_HOST` (the IPv4 of the PC, without `http://`) and `DEVICE_TOKEN` (the same as `WALKIE_TOKEN`).
-4. Open `AIWalkieTalkie/AIWalkieTalkie.ino`, choose the board in *Tools → Board → esp32*: **M5StickCPlus** or **M5Core2**, the port, and upload. On the StickC Plus keep the default *Partition Scheme*, **Huge APP**: the firmware does not fit in the 1.2 MB ones.
+4. Open `AIWalkieTalkie/AIWalkieTalkie.ino`, choose the board in *Tools → Board → esp32*: **M5StickCPlus** or **M5Core2**, the port, and upload. On the StickC Plus keep the default *Partition Scheme*, **Huge APP** (the firmware takes about 1.26 MB).
 
 With a HAT SPK2 on the StickC Plus, set `#define USE_HAT_SPK2 1` in `Config.h` first.
 
