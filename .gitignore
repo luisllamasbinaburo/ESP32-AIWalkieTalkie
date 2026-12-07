@@ -1,0 +1,12 @@
+# Secrets
+AIWalkieTalkie/secrets.h
+config/local.ps1
+
+# Build output
+**/bin/
+**/obj/
+build/
+tools/simulator/build/
+__pycache__/
+.vs/
+.vscode/
